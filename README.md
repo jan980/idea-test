@@ -4,6 +4,14 @@ Test your next idea in about 1,000 cold emails. A Claude Code skill that finds t
 
 I built it to find out whether real estate agents would pay for listing videos. They would not. The kill rule was set at 1,000 emails; I called it at 708, and this is the loop that ran them.
 
+## What you need
+
+- Claude Code
+- A CRM that Claude can reach, by API or in a browser tab (I used Close)
+- One to three sending mailboxes, warmed up (I used 3, at 25 emails a day each)
+- A way to read your trigger (I used Apify for Zillow, about $3 a run)
+- You, for about ten minutes a day, to approve samples
+
 ## What it did for me
 
 One offer, one trigger, one email, seven weeks (7 October to 24 November 2026).
