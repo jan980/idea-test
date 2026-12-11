@@ -10,7 +10,7 @@ I built it to find out whether real estate agents would pay for listing videos. 
 - A CRM that Claude can reach, by API or in a browser tab (I used Close)
 - One to three sending mailboxes, warmed up (I used 3, at 25 emails a day each)
 - A way to read your trigger (I used Apify for Zillow, about $3 a run)
-- You, for about ten minutes a day, to approve samples
+- You, for about ten minutes a day, to approve the samples or other deliverables you send after people say yes
 
 ## What it did for me
 
