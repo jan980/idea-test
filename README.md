@@ -25,7 +25,7 @@ Three tests ran inside it, one at a time. All three lost and were dropped:
 | A GIF of the video in the first email | 3 replies per 100, against 6 without |
 | Team leads and broker-owners instead of solo agents | 114 sent, 0 yes |
 
-The agents who said yes told me the same thing on the phone: they already had something cheaper that did the job. That answer is what the test was for.
+I got 11 of the 16 who said yes on the phone, and they told me the same thing: they already had something cheaper that did the job. That answer is what the test was for.
 
 ## How it works
 
